@@ -304,13 +304,22 @@ body,
     overflow-x: clip;
 }
 
-.hero-section,
-[data-hero],
-section:first-of-type {
-    min-height: 100svh;
-    max-height: 100svh;
-    overflow: clip;
-    position: relative;
+html,
+body,
+#root {
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+
+/* Remove section:first-of-type so Exposure and other tall sections never clip */
+
+header,
+nav {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    z-index: 50;
 }
 
 header,
