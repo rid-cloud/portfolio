@@ -304,6 +304,15 @@ body,
     overflow-x: clip;
 }
 
+.hero-section,
+[data-hero],
+section:first-of-type {
+    min-height: 100svh;
+    max-height: 100svh;
+    overflow: clip;
+    position: relative;
+}
+
 header,
 nav {
     width: 100%;
